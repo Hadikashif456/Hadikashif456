@@ -1,66 +1,101 @@
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&pause=1000&color=00FF41&center=true&vCenter=true&width=620&lines=root%40hadi%3A~%24+whoami;CS+Student+%7C+AI+Engineer+%7C+Freelance+Dev;Building+Jarvis+—+AI+Voice+Assistant;Accepted+%40+JKU+Linz+Austria+%7C+BSc+AI;Open+to+Internships+%26+Collaborations" />
+<div align="center">
+
+# Hadi Kashif
+
+### AI Engineer · CS Student @ UMT Lahore
+
+Certified developer specializing in AI solutions, networking, and creative digital experiences.
+
+Received offer letters from top universities in Europe (Italy) and preparing to go abroad for further studies.
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=SF+Pro&size=20&pause=1000&color=1D1D1F&center=true&vCenter=true&width=640&lines=Building+Orbit+Mafia+%2B+CodeAudit+Agent;Python+%7C+FastAPI+%7C+React+%7C+Machine+Learning;Open+to+Internships+%26+Collaborations)](https://git.io/typing-svg)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0071E3?style=for-the-badge&logo=apple&logoColor=white)](https://hadikashif456.github.io/Hadi-Kashif-Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0071E3?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hadikashif/)
+[![Email](https://img.shields.io/badge/Email-1D1D1F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kashifhadi645@gmail.com)
 
 </div>
 
 ---
 
-```bash
-┌──(hadi㉿dev)-[~]
-└─$ cat about.txt
+## About
 
-  Name    : Hadi Kashif
-  Role    : CS Student @ UMT Lahore | AI/ML | Freelance Dev
-  Mission : Building intelligent systems that actually work
-  Status  : [ ONLINE ] — Open to opportunities
-  Location: Lahore, Pakistan 🇵🇰
-  Contact : kashifhadi645@gmail.com
-```
+I'm Hadi Kashif, a Computer Science student at UMT Lahore, with a passion for cutting-edge technology.
+
+My objective is to create innovative solutions in AI development, networking, and digital experiences. With expertise in Python, C++, networking protocols, and video editing, I bring a unique blend of technical and creative skills to every project.
+
+📍 Lahore, Pakistan · 🎓 BS Computer Science, UMT Lahore (2023 — Present) · 🌍 English, Urdu, German (Beginner)
 
 ---
 
-```bash
-┌──(hadi㉿dev)-[~/projects]
-└─$ ls -la --flagship
+## Currently Building
 
-  🤖  Jarvis AI Assistant     →  Voice-powered AI via OpenAI API + NLP + Speech Recognition
-  🛒  E-Commerce Platform     →  Full-stack web app | Freelance — 10+ clients served
-  📊  Data Analytics @ Elevvo →  Internship — real-world analytics & data pipelines
-  🎬  The Ignition            →  Short film / videography project — Lahore
-```
+| Project | What it does |
+|---|---|
+| [**Orbit Mafia**](https://github.com/Hadikashif456/orbit-mafia) | AI health guardian for Moon and Mars crews. Flags health risk about 48 hours early. NASA Space Apps 2026. |
+| [**CodeAudit Agent**](https://github.com/Hadikashif456/codeAudit-agent) | Paste a GitHub repo URL, get a security audit. AI proposes a fix, the system verifies it. |
+| [**Audio-Aura**](https://github.com/Hadikashif456/Audio-Aura) | Real-time noise suppression in the browser. No install, no backend. |
 
 ---
 
-```bash
-┌──(hadi㉿dev)-[~/tools]
-└─$ cat stack.config
-```
+## Skills
+
+**Programming:** Python · C++ · JavaScript · TypeScript · SQL · Java
+
+**AI & Web:** React · FastAPI · OpenAI API · HTML5 · CSS3 · Machine Learning
+
+**Tools & Networking:** Git · Linux · Docker · Cisco Packet Tracer · Premiere Pro · After Effects
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python&logoColor=00FF41)
-![C++](https://img.shields.io/badge/C++-000?style=for-the-badge&logo=c%2B%2B&logoColor=00FF41)
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=00FF41)
-![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react&logoColor=00FF41)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-000?style=for-the-badge&logo=openai&logoColor=00FF41)
-![SQL](https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=mysql&logoColor=00FF41)
-![HTML5](https://img.shields.io/badge/HTML5-000?style=for-the-badge&logo=html5&logoColor=00FF41)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=00FF41)
-![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=00FF41)
-![Linux](https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux&logoColor=00FF41)
+![Hadi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hadikashif456&show_icons=true&theme=default&title_color=1D1D1F&icon_color=0071E3&text_color=1D1D1F&bg_color=F5F5F7&border_color=E8E8ED&hide_border=false)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hadikashif456&layout=compact&theme=default&title_color=1D1D1F&text_color=1D1D1F&bg_color=F5F5F7&border_color=E8E8ED&hide_border=false)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hadikashif456&theme=default&background=F5F5F7&ring=0071E3&fire=0071E3&currStreakNum=1D1D1F&sideNums=1D1D1F&currStreakLabel=0071E3&sideLabels=0071E3&dates=86868B)
 
 </div>
 
 ---
 
-```bash
-┌──(hadi㉿dev)-[~/connect]
-└─$ netstat -active --social
+## Featured Projects
 
-  LinkedIn  →  https://www.linkedin.com/in/hadikashif/
-  Portfolio →  https://hadikashif456.github.io/Hadi-Kashif-Portfolio/
-  Email     →  Kashifhadi645@gmail.com
-```
+| Project | What it does |
+|---|---|
+| [**orbit-mafia**](https://github.com/Hadikashif456/orbit-mafia) | NASA Space Apps 2026. Crew Resilience Index, real NASA OSD-575 data, AI copilot. |
+| [**codeAudit-agent**](https://github.com/Hadikashif456/codeAudit-agent) | Security audit for any public repo. Deterministic detectors plus verified AI fixes. |
+| [**Audio-Aura**](https://github.com/Hadikashif456/Audio-Aura) | Browser noise suppression with Web Audio API. Works with any earbuds. |
+| [**Edumorph**](https://github.com/Hadikashif456/Edumorph) | AI-powered personalized learning. React + Node + Hugging Face. |
+| [**Jarvis-AI-Agent**](https://github.com/Hadikashif456/Jarvis-AI-Agent) | Voice assistant in Python. Speech recognition, OpenAI API, task automation. |
+| [**Data-Analysis-Internship**](https://github.com/Hadikashif456/Data-Analysis-Internship) | Excel dashboards, Titanic EDA, RFM customer segmentation, survey cleaning. |
 
 ---
 
-<div align="center">
+## Education
+
+**2023 — Present · BS Computer Science, UMT Lahore**
+Specializing in Artificial Intelligence and Network Security
+
+**2021 — 2023 · Pre-Engineering, Forman Christian College**
+Focus on Physics and Advanced Mathematics
+
+**2019 — 2021 · Pre-Medical, Pride Public High School**
+Top of class with A+ grade in all subjects
+
+## Certificates
+
+A.I. with Python — Harvard · NextGen AI Bootcamp — Google Developer Group · Python Essentials 1 — Cisco · IT for Business Success — HP Life (2024) · Speed Programming — University Tech Event (2023) · Social Media Marketing — Professional Certification (2021)
+
+---
+
+## Get in Touch
+
+Let's create something amazing together.
+
+[LinkedIn](https://www.linkedin.com/in/hadikashif/) · [Portfolio](https://hadikashif456.github.io/Hadi-Kashif-Portfolio/) · [kashifhadi645@gmail.com](mailto:kashifhadi645@gmail.com)
+
+Lahore, Pakistan · +92 313 6506338
